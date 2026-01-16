@@ -1,0 +1,19 @@
+# AgentBeats Purple Agent Requirements
+# Python >= 3.11 required
+
+# A2A SDK for agent-to-agent communication (required for assessment flow)
+# [http-server] extra includes starlette and sse-starlette for A2AStarletteApplication
+a2a-sdk[http-server]>=0.3.5
+
+# ASGI server for A2AStarletteApplication
+uvicorn>=0.30.0
+
+# LLM client - OpenAI SDK (supports OpenAI and OpenRouter)
+openai>=1.0.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Data validation (used by A2A SDK)
+pydantic>=2.0.0
+

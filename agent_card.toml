@@ -1,0 +1,21 @@
+# Agent Card for Time Series Purple Agent (A2A-compliant)
+# This file is loaded at startup by purple_agent.py
+# The URL is patched at runtime based on --card-url argument
+
+name = "Melady_Agent-TS-Base-Purple"
+description = "Baseline purple agent for Time Series benchmark - no tools, extensible template for workshop participants"
+url = "http://localhost:9019"  # Patched at runtime
+version = "1.0.0"
+defaultInputModes = ["text"]
+defaultOutputModes = ["text"]
+
+[capabilities]
+streaming = false
+
+[[skills]]
+id = "timeseries_forecasting"
+name = "Time Series Forecasting"
+description = "Performs time series forecasting and analysis tasks without tools"
+tags = ["benchmark", "timeseries", "forecasting", "baseline"]
+examples = []
+

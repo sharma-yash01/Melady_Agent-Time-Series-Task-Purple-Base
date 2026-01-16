@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*
+*.key
+*secret*
+*secrets*
+temp-secrets.md
+secrets.md
+
+# Test files
+test_*.py
+*_test.py
+tests/
+
+# Logs
+*.log
+
